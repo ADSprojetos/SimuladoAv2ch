@@ -321,6 +321,8 @@ html[data-theme="dark"] .source-badge.ch{background:rgba(251,192,45,.14);color:#
 .source-legend b{color:var(--tx)}
 .mp .m-t th{border:1px solid #000;padding:4px 8px;background:#e7f2f0;color:#173b34}
 .mp .m-t td{white-space:nowrap}
+.mp .m-t td.m-red{background:red;color:#000}
+.mp .m-t tr:first-child td{border:1px solid #000;padding:4px 8px;background:#e7f2f0;color:#173b34;font-weight:700}
 .mp .m-t2 td{white-space:nowrap}
 .clue-review{margin:10px 0;padding:9px 12px;border:1px solid var(--yb);border-radius:4px;background:var(--y);font-size:13px}
 .clue-review p{margin:4px 0}
@@ -336,3 +338,11 @@ html[data-theme="dark"] .source-badge.ch{background:rgba(251,192,45,.14);color:#
 .assertion-line b{color:var(--g);margin-right:5px}
 .fb .wl,.clue-review{display:none!important}
 .fb .macete-badge{margin-top:8px}
+
+/* Volume: aparece só no desktop (mouse); some em celular/tablet */
+.vol{display:none}
+@media (hover:hover) and (pointer:fine){
+  .vol{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
+  .vol .volr{width:84px;height:4px;cursor:pointer;accent-color:var(--g,#137d70)}
+  #start .vol{margin-left:8px;font-size:.85rem}
+}

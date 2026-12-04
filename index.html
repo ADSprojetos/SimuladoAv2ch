@@ -32,7 +32,7 @@
     <p class="source-legend"><b>Selos de origem:</b> AV2 (DIA 1) = prova de sábado (14/11) · AV2 (DIA 2) = prova de 16/11 · AV2 (2ª CH) = avaliação de 30/11 · VARIANTE INSPIRADA = questão reformulada a partir de um tema das provas · NOVA / INÉDITA = questão criada para este treino.</p>
     <p class="taphint" id="tapHint">🎵 Toque na tela para ligar a música</p>
     <div class="row"><button class="btn big" id="go">Começar</button><button class="btn ghost shuf" type="button">Embaralhamento: automático</button></div>
-    <p style="margin:16px 0 0" class="row"><button class="btn ghost small sndbtn" id="sndStart" type="button">🔊 Música: on</button><button class="btn ghost small" id="bassToggle" type="button">📳 Vibração: ligada</button></p>
+    <p style="margin:16px 0 0" class="row"><button class="btn ghost small sndbtn" id="sndStart" type="button">🔊 Música: on</button><button class="btn ghost small" id="bassToggle" type="button">📳 Vibração: ligada</button><label class="vol" title="Volume"><span aria-hidden="true">🔉</span><input class="volr" type="range" min="0" max="100" step="1" value="100" aria-label="Volume"></label></p>
   </section>
 
   <!-- Jogo -->
@@ -50,6 +50,7 @@
       <button class="tsw" type="button" role="switch" aria-checked="false" aria-label="Modo escuro" title="Modo claro / escuro"><i></i></button>
       <div class="chip" id="stc" title="Sequência de acertos"><i>🔥</i><span id="st">0</span></div>
       <div class="chip" title="Acertos">⭐ <span id="sc">0</span></div>
+      <label class="vol" title="Volume"><input class="volr" type="range" min="0" max="100" step="1" value="100" aria-label="Volume"></label>
       <button class="chip" id="snd" aria-label="Ligar ou desligar o som" type="button">🔊</button>
     </div>
     <div class="card slide" id="qcard">
