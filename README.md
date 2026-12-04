@@ -26,9 +26,7 @@
 ![Sem build](https://img.shields.io/badge/build-nenhum-137d70?style=flat-square)
 ![GitHub Pages](https://img.shields.io/badge/deploy-GitHub%20Pages-222?style=flat-square&logo=github)
 
-### 👉 [**JOGAR AGORA**](https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/) 👈
-
-<sub>↑ troque `SEU-USUARIO` e `NOME-DO-REPOSITORIO` pelo seu usuário e pelo nome do repositório</sub>
+### 👉 [**JOGAR AGORA**](https://adsprojetos.github.io/SimuladoAv2ch/) 👈
 
 </div>
 
@@ -122,7 +120,7 @@ cd NOME-DO-REPOSITORIO
 5. Espere cerca de 1 a 2 minutos. O site fica em:
 
 ```
-https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/
+https://https://adsprojetos.github.io/SimuladoAv2ch/
 ```
 
 > 💡 **Dica:** se preferir manter o nome longo do arquivo, o link fica `.../NOME-DO-REPOSITORIO/NOME_DO_ARQUIVO.html`. Com `index.html` o endereço fica bem mais limpo.
