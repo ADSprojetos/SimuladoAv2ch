@@ -28,7 +28,6 @@
 
 ### 👉 [**JOGAR AGORA**](https://adsprojetos.github.io/SimuladoAv2ch/) 👈
 
-<sub>↑ troque `SEU-USUARIO` e `NOME-DO-REPOSITORIO` pelo seu usuário e pelo nome do repositório</sub>
 
 </div>
 
