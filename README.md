@@ -26,7 +26,7 @@
 ![Sem build](https://img.shields.io/badge/build-nenhum-137d70?style=flat-square)
 ![GitHub Pages](https://img.shields.io/badge/deploy-GitHub%20Pages-222?style=flat-square&logo=github)
 
-### 👉 [**JOGAR AGORA**](https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/) 👈
+### 👉 [**JOGAR AGORA**](https://adsprojetos.github.io/SimuladoAv2ch/) 👈
 
 <sub>↑ troque `SEU-USUARIO` e `NOME-DO-REPOSITORIO` pelo seu usuário e pelo nome do repositório</sub>
 
