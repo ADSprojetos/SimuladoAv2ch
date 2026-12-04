@@ -58,4 +58,4 @@ O banco de questões cobre os seis pilares cobrados na avaliação:
 Abra diretamente o link publicado no **GitHub Pages** em qualquer navegador moderno (desktop ou mobile):
 
 ```text
-https://<seu-usuario>.github.io/<nome-do-repositorio>/
+[https://<seu-usuario>.github.io/<nome-do-repositorio>/](https://adsprojetos.github.io/SimuladoAv2ch/)
