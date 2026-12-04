@@ -106,7 +106,7 @@ Cada tema tem questões de conceito, de sintaxe (tags, seletores, `for`, `if`, b
 Não precisa de Node, build ou servidor. Baixe e abra:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+git clone https://github.com/ADSprojetos/SimuladoAv2ch.git
 cd NOME-DO-REPOSITORIO
 # abra o arquivo HTML no navegador (duplo clique serve)
 ```
