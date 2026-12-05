@@ -333,7 +333,7 @@ html[data-theme="dark"] .source-badge.ch{background:rgba(251,192,45,.14);color:#
 
 
 /* Afirmações I, II e III em linhas independentes */
-.assertion-list{display:flex;flex-direction:column;gap:7px;margin:10px 0 12px;padding:10px 12px;background:var(--sf);border:1px solid var(--sb);border-radius:6px}
+.assertion-list{display:flex;flex-direction:column;gap:6px;margin:8px 0 10px;padding:0;background:none;border:0;border-radius:0}
 .assertion-line{display:block;padding:3px 0;color:var(--tx);line-height:1.55}
 .assertion-line b{color:var(--g);margin-right:5px}
 .fb .wl,.clue-review{display:none!important}
@@ -346,3 +346,56 @@ html[data-theme="dark"] .source-badge.ch{background:rgba(251,192,45,.14);color:#
   .vol .volr{width:84px;height:4px;cursor:pointer;accent-color:var(--g,#137d70)}
   #start .vol{margin-left:8px;font-size:.85rem}
 }
+
+
+/* ===== Código inline (dentro do texto e das afirmações), claro e escuro ===== */
+code.ic{font:400 .9em/1.5 "Cascadia Code","Fira Code",Consolas,"Courier New",monospace;background:var(--sf);color:var(--tx);border:1px solid var(--sb);border-radius:4px;padding:.05em .38em;white-space:pre-wrap;word-spacing:0;text-align:left;text-justify:none;overflow-wrap:anywhere;tab-size:2}
+.ic .t{color:#0b5cad}.ic .s{color:#a31515}.ic .c{color:#2e7d32;font-style:italic}.ic .v{color:#b45309}.ic .k{color:#7b1fa2}.ic .p{color:#0b6aa8}.ic .a{color:#b45309}
+html[data-theme="dark"] .ic .t{color:#7cb7ff}html[data-theme="dark"] .ic .s{color:#ffab91}html[data-theme="dark"] .ic .c{color:#8bc48f}html[data-theme="dark"] .ic .v{color:#ffb86c}html[data-theme="dark"] .ic .k{color:#d7a3e8}html[data-theme="dark"] .ic .p{color:#8ecbff}html[data-theme="dark"] .ic .a{color:#ffb86c}
+.scn code,.hintbox code,.fb code,.cb code{font-family:"Cascadia Code","Fira Code",Consolas,"Courier New",monospace}
+.ic .sq{width:.75em;height:.75em;vertical-align:-.03em}
+.ic mark,.scn mark code{background:transparent}
+
+/* ===== Emuladores interativos ===== */
+.emu-note{display:flex;align-items:center;gap:7px;margin:0 0 6px;font-size:11.5px;line-height:1.35;color:var(--mu)}
+.emu-note::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--g)}
+.emu-note b{color:var(--g);letter-spacing:.03em}
+.mp [hidden]{display:none!important}
+.mp .emu-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.mp .emu-row .emu-out{flex-basis:100%;min-height:24px}
+.mp .emu-box{width:80px;height:50px;background:#fff;border:1px solid #333;cursor:pointer;transition:background .12s}
+.mp .emu-box.on{background:yellow}
+.mp .emu-box:focus-visible,.mp .m-b:focus-visible,.mp .emu-reset:focus-visible,.mp .emu-sel:focus-visible,.mp .emu-lbl input:focus-visible{outline:2px solid #137d70;outline-offset:2px}
+.mp .m-b{cursor:pointer}
+.mp .m-b:active{background:#cfcfcf}
+.mp .emu-reset{font:inherit;font-size:12px;background:none;border:0;color:#137d70;text-decoration:underline;cursor:pointer;padding:2px 4px}
+.mp .emu-val{font-size:13px}
+.mp .emu-lbl{display:inline-flex;align-items:center;gap:6px;font-size:13px}
+.mp .emu-lbl input[type=range]{width:140px}
+.mp .emu-sel{font:inherit;padding:4px 8px;border:1px solid #888;border-radius:3px;background:#fff;color:#111}
+.mp .emu-none{color:#666;font-size:12px;font-style:italic}
+
+/* ===== Miniquadros centralizados + emulador acompanha o tema ===== */
+.mp{text-align:center}
+.mp>*{text-align:left}
+.mp>table,.mp>div>table{margin-left:auto;margin-right:auto}
+.mp>ul,.mp>ol{display:table;margin-left:auto!important;margin-right:auto!important}
+.mp>div:not(.emu-row){margin-left:auto;margin-right:auto}
+.mp>div[style*="display:flex"]{justify-content:center}
+.mp td{text-align:left}.mp th{text-align:center}
+.mp .emu-row{justify-content:center;text-align:center}
+.mp .emu-row .emu-out{display:flex;justify-content:center}
+.mp .emu-lbl{justify-content:center}
+.mp .emu-box{margin:0 auto}
+
+.mp.emu{background:var(--sf);color:var(--tx);border-color:var(--sb)}
+.mp.emu .mpl{color:var(--mu)}
+.mp.emu .emu-box{background:transparent;border:1px solid var(--tx)}
+.mp.emu .emu-box.on{background:yellow}
+.mp.emu .m-b{background:var(--hov);color:var(--tx);border:1px solid var(--mu)}
+.mp.emu .m-b:active{background:var(--sb)}
+.mp.emu .emu-sel{background:var(--card);color:var(--tx);border:1px solid var(--mu)}
+.mp.emu .emu-none{color:var(--mu)}
+.mp.emu .emu-reset{color:var(--g)}
+html[data-theme="dark"] .mp.emu .emu-reset{color:#5fd3c3}
+html[data-theme="dark"] .mp.emu .emu-lbl input[type=range]{accent-color:#5fd3c3}

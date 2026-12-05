@@ -8,4 +8,8 @@
     sync();
     if(typeof MX!=="undefined"&&MX.on&&matchMedia("(prefers-reduced-motion:reduce)").matches)MX.draw(0)})});
   sync();
+  try{var mq=matchMedia("(prefers-color-scheme:dark)"),fn=function(e){
+    try{if(localStorage.getItem("adf-theme"))return}catch(_){}
+    root.dataset.theme=e.matches?"dark":"light";sync()};
+    if(mq.addEventListener)mq.addEventListener("change",fn);else if(mq.addListener)mq.addListener(fn)}catch(e){}
 })();
